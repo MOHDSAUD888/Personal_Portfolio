@@ -31,7 +31,7 @@ const DEFAULT_DATA = {
     about_title_rest: "Is My Passion",
     // Wrap words in **double stars** to make them purple and bold.
     about_text:
-      "I'm a **Cloud & DevOps Engineer** in the making, with nearly four years of **customer-facing operations** experience. I build and secure infrastructure on **AWS** using Terraform, Docker and CI/CD, and I'm always learning something new.",
+      "I'm a **Cloud & DevOps Engineer** in the making, with nearly four years of **customer-facing operations** experience. I'm building a CI pipeline with Docker, GitHub Actions and Trivy, preparing for **AWS** Solutions Architect – Associate, and learning Terraform for AWS next.",
 
     projects_title: "I make Incredible",
     projects_highlight: "Projects",
@@ -65,13 +65,31 @@ const DEFAULT_DATA = {
   /* ---------- Projects (numbered automatically: 01, 02, ...) ---------- */
   projects: [
     {
+      category: "Security Research",
+      title: "Ola S1 Scooter Dashboard:\nSecurity Research & Android App",
+      stack: "Linux, Android, IPv6, gRPC, CAN bus, Java, Python, GitHub Actions",
+      status: "Completed",
+      image: "",
+      link: "https://github.com/MOHDSAUD888/OLA-S1Air-S1Pro-YouTube",
+      visible: "yes",
+    },
+    {
+      category: "Android TV",
+      title: "Islamic TV\nLauncher",
+      stack: "Android TV, Java, Android SDK, ADB",
+      status: "Completed",
+      image: "https://raw.githubusercontent.com/MOHDSAUD888/islamic-tv-launcher/main/docs/screenshots/islamic-home.jpg",
+      link: "https://github.com/MOHDSAUD888/islamic-tv-launcher",
+      visible: "yes",
+    },
+    {
       category: "DevSecOps",
       title: "Secure Cloud\nDevSecOps Pipeline",
       stack: "AWS, Terraform, GitHub Actions, Docker, Trivy, ECR, EC2, CloudWatch",
       status: "In progress",
       image: "",
       link: "",
-      visible: "yes",
+      visible: "no",
     },
     {
       category: "IaC",
@@ -80,14 +98,14 @@ const DEFAULT_DATA = {
       status: "In progress",
       image: "",
       link: "",
-      visible: "yes",
+      visible: "no",
     },
     {
       category: "Web",
       title: "Portfolio Website",
       stack: "HTML, CSS, JavaScript, Swiper JS, Anime JS, GitHub Pages",
       status: "Completed",
-      image: "",
+      image: "assets/img/portfolio-home.jpg",
       link: "https://github.com/MOHDSAUD888/Personal_Portfolio",
       visible: "yes",
     },
@@ -144,9 +162,9 @@ const DEFAULT_DATA = {
     },
     {
       title: "Linux & Networking",
-      description: "Solid foundation in Linux administration, networking and cloud security basics.",
+      description: "Comfortable on the Linux command line, with networking and cloud security basics.",
       subtitle: "Skills",
-      items: "Ubuntu, Bash Scripting, Linux Administration, TCP/IP, DNS, DHCP, HTTP/HTTPS, VPC Subnetting, Routing Tables, Firewalls, Security Groups",
+      items: "Ubuntu, Bash Scripting, Linux Command Line, TCP/IP, DNS, DHCP, HTTP/HTTPS, VPC Subnetting, Routing Tables, Firewalls, Security Groups",
       visible: "yes",
     },
     {
