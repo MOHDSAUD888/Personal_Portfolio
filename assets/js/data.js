@@ -69,7 +69,7 @@ const DEFAULT_DATA = {
       title: "Ola S1 Scooter Dashboard:\nSecurity Research & Android App",
       stack: "Linux, Android, IPv6, gRPC, CAN bus, Java, Python, GitHub Actions",
       status: "Completed",
-      image: "",
+      image: "assets/img/ola-s1-banner.jpg",
       link: "https://github.com/MOHDSAUD888/OLA-S1Air-S1Pro-YouTube",
       visible: "yes",
     },
