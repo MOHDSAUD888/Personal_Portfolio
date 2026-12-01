@@ -15,8 +15,8 @@ const DEFAULT_DATA = {
   /* ---------- Profile: one value per key ---------- */
   profile: {
     logo: "Mohd Saud",
-    page_title: "Mohd Saud | Cloud & DevOps Engineer",
-    page_description: "Portfolio of Mohd Saud: Cloud & DevOps engineer in the making, working with AWS, Terraform, Docker, CI/CD and Cloud Security.",
+    page_title: "Mohd Saud | Aspiring Cloud & DevOps Engineer",
+    page_description: "Portfolio of Mohd Saud: a 2026 B.Tech CSE graduate moving into Cloud & DevOps, with projects built through AI pair-programming and AWS Solutions Architect – Associate preparation in progress.",
     greeting: "Hello, I'm",
     name_line1: "Mohd",
     name_line2: "Saud",
@@ -31,7 +31,7 @@ const DEFAULT_DATA = {
     about_title_rest: "Is My Passion",
     // Wrap words in **double stars** to make them purple and bold.
     about_text:
-      "I'm a **Cloud & DevOps Engineer** in the making, with nearly four years of **customer-facing operations** experience. I'm building a CI pipeline with Docker, GitHub Actions and Trivy, preparing for **AWS** Solutions Architect – Associate, and learning Terraform for AWS next.",
+      "I'm a **B.Tech Computer Science** graduate (2026) moving into **Cloud & DevOps** after nearly four years as a Service Advisor at a Maruti Suzuki dealership, handling **customers and escalations**. I build my projects with **AI pair-programming** (Claude Code), from security research on my own Ola S1 scooter to a prayer-time home screen for our Android TV. I'm now preparing for **AWS** Solutions Architect – Associate.",
 
     projects_title: "I make Incredible",
     projects_highlight: "Projects",
@@ -42,7 +42,7 @@ const DEFAULT_DATA = {
     testimonials_title_highlight: "What They Say",
     testimonials_title_rest: "About Me",
     contact_title: "Contact Me",
-    contact_text: "Open to Cloud / DevOps roles. Let's talk!",
+    contact_text: "Open to entry-level IT, cloud and support roles. Let's talk!",
 
     email: "mosaud1997@icloud.com", // also the mail icon in the hero
     location: "Lucknow, Uttar Pradesh, India",
@@ -77,7 +77,7 @@ const DEFAULT_DATA = {
       category: "Android TV",
       title: "Islamic TV\nLauncher",
       stack: "Android TV, Java, Android SDK, ADB",
-      status: "Completed",
+      status: "In daily use",
       image: "https://raw.githubusercontent.com/MOHDSAUD888/islamic-tv-launcher/main/docs/screenshots/islamic-home.jpg",
       link: "https://github.com/MOHDSAUD888/islamic-tv-launcher",
       visible: "yes",
@@ -128,7 +128,7 @@ const DEFAULT_DATA = {
       organization: "Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow",
       period: "Class of\n2026",
       description:
-        "Studied computer science fundamentals, programming, networking and problem solving, and moved into Cloud and DevOps through hands-on projects.",
+        "Graduated in June 2026. Studied computer science fundamentals, programming and networking.",
       visible: "yes",
     },
     {
@@ -146,7 +146,7 @@ const DEFAULT_DATA = {
       organization: "Integral University, Lucknow",
       period: "2018",
       description:
-        "Built a strong technical base in automobile systems, which led to my first professional role in the automotive industry.",
+        "Studied automobile systems, which led to my Service Advisor role in the automotive industry.",
       visible: "yes",
     },
   ],
@@ -154,24 +154,24 @@ const DEFAULT_DATA = {
   /* ---------- What I Offer (cards that open with the arrow button) ---------- */
   services: [
     {
-      title: "Cloud & DevOps Skills",
-      description: "Building, automating and deploying infrastructure on AWS with Infrastructure as Code and CI/CD pipelines.",
-      subtitle: "Skills",
-      items: "AWS EC2, S3, VPC, IAM, ECR, Route 53, Secrets Manager, CloudWatch, GCP, Terraform, Docker, GitHub Actions, CI/CD, Trivy",
+      title: "Cloud (Studying)",
+      description: "AWS services and Terraform I'm studying for AWS Solutions Architect – Associate, plus Google Cloud Skills Boost labs.",
+      subtitle: "Studying",
+      items: "AWS EC2, S3, VPC, IAM, ECR, Route 53, Secrets Manager, CloudWatch, Terraform, Google Cloud",
       visible: "yes",
     },
     {
       title: "Linux & Networking",
       description: "Comfortable on the Linux command line, with networking and cloud security basics.",
       subtitle: "Skills",
-      items: "Ubuntu, Bash Scripting, Linux Command Line, TCP/IP, DNS, DHCP, HTTP/HTTPS, VPC Subnetting, Routing Tables, Firewalls, Security Groups",
+      items: "Ubuntu, Bash Scripting, Linux Command Line, TCP/IP, IPv6, DNS, DHCP, HTTP/HTTPS, Subnetting, Routing Tables, Firewalls, Security Groups",
       visible: "yes",
     },
     {
       title: "Development Tools",
-      description: "Tools and languages I use every day to build, test and document my work.",
-      subtitle: "Tools",
-      items: "Python, HTML, CSS, JavaScript, Git, GitHub, VS Code, MySQL, VMware, VirtualBox, Kali Linux, Windows Server",
+      description: "Tools I've used in my own projects, built with AI pair-programming (Claude Code).",
+      subtitle: "Used in projects",
+      items: "GitHub Actions, Docker, Trivy, Git, GitHub, GitHub Pages, Python (scripting level), PowerShell, Android ADB, HTML, CSS, JavaScript, VS Code, MySQL, VMware, VirtualBox, Kali Linux, Windows Server",
       visible: "yes",
     },
     {
